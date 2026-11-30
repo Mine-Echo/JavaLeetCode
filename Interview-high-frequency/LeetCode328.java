@@ -1,6 +1,6 @@
 //奇偶链表
 
-class Solution {
+class LeetCode328 {
 
     public class ListNode {
         int val;

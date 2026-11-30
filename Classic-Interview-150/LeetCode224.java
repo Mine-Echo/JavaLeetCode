@@ -85,39 +85,39 @@ public class LeetCode224 {
 // 官方解法，因为这题没有乘除法，核心思想就是直接把括号去除，然后就是顺序运算
 // 官方解法就是每次遇到（ 就把当前符号压栈，遇到 ）就出栈，实际的符号就是 遇到的符号*栈顶的符号
 // 相当于在遍历的同时把左右括号去掉了，然后如果括号外面为-号，就把括号内的+变成-，-变成+
-class Solution {
-    public int calculate(String s) {
-        Deque<Integer> ops = new LinkedList<Integer>();
-        ops.push(1);
-        int sign = 1;
+// class Solution {
+//     public int calculate(String s) {
+//         Deque<Integer> ops = new LinkedList<Integer>();
+//         ops.push(1);
+//         int sign = 1;
 
-        int ret = 0;
-        int n = s.length();
-        int i = 0;
-        while (i < n) {
-            if (s.charAt(i) == ' ') {
-                i++;
-            } else if (s.charAt(i) == '+') {
-                sign = ops.peek();
-                i++;
-            } else if (s.charAt(i) == '-') {
-                sign = -ops.peek();
-                i++;
-            } else if (s.charAt(i) == '(') {
-                ops.push(sign);
-                i++;
-            } else if (s.charAt(i) == ')') {
-                ops.pop();
-                i++;
-            } else {
-                long num = 0;
-                while (i < n && Character.isDigit(s.charAt(i))) {
-                    num = num * 10 + s.charAt(i) - '0';
-                    i++;
-                }
-                ret += sign * num;
-            }
-        }
-        return ret;
-    }
-}
+//         int ret = 0;
+//         int n = s.length();
+//         int i = 0;
+//         while (i < n) {
+//             if (s.charAt(i) == ' ') {
+//                 i++;
+//             } else if (s.charAt(i) == '+') {
+//                 sign = ops.peek();
+//                 i++;
+//             } else if (s.charAt(i) == '-') {
+//                 sign = -ops.peek();
+//                 i++;
+//             } else if (s.charAt(i) == '(') {
+//                 ops.push(sign);
+//                 i++;
+//             } else if (s.charAt(i) == ')') {
+//                 ops.pop();
+//                 i++;
+//             } else {
+//                 long num = 0;
+//                 while (i < n && Character.isDigit(s.charAt(i))) {
+//                     num = num * 10 + s.charAt(i) - '0';
+//                     i++;
+//                 }
+//                 ret += sign * num;
+//             }
+//         }
+//         return ret;
+//     }
+// }
