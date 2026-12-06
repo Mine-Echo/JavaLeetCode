@@ -1,3 +1,5 @@
+package Huawei;
+
 //成绩排序
 
 import java.util.*;

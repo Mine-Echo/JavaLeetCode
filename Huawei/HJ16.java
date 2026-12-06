@@ -1,3 +1,5 @@
+package Huawei;
+
 
 //购物单
 import java.util.Scanner;

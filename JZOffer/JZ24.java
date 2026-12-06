@@ -1,3 +1,5 @@
+package JZOffer;
+
 //反转链表
 
 public class JZ24 {

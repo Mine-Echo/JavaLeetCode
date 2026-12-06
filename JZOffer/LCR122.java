@@ -1,3 +1,5 @@
+package JZOffer;
+
 class LCR122 {
     public static String pathEncryption(String path) {
         //方法1 调库

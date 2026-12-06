@@ -1,3 +1,5 @@
+package JZOffer;
+
 //找出最小的k个数
 import java.util.*;
 

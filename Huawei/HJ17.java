@@ -1,3 +1,5 @@
+package Huawei;
+
 
 //坐标移动
 import java.util.Scanner;

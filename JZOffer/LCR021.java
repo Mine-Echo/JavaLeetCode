@@ -1,3 +1,5 @@
+package JZOffer;
+
 //删除链表倒数第n个节点
 
 public class LCR021 {

@@ -1,3 +1,5 @@
+package LeetCodeHot100.binary_search;
+
 public class LC34 {
     public int[] searchRange(int[] nums, int target) {
         int[] result={-1,-1};

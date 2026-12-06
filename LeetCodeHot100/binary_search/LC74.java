@@ -1,3 +1,5 @@
+package LeetCodeHot100.binary_search;
+
 public class LC74 {
     public boolean searchMatrix(int[][] matrix, int target) {
         int left = 0, right = matrix.length-1;

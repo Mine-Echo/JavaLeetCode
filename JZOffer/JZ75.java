@@ -1,3 +1,5 @@
+package JZOffer;
+
 //字符流中第一个不重复的字符
 
 import java.util.*;

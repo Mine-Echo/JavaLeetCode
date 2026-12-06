@@ -1,3 +1,5 @@
+package JZOffer;
+
 //包含min函数的栈
 import java.util.Stack;
 public class JZ30 {

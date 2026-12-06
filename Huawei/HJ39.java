@@ -1,3 +1,5 @@
+package Huawei;
+
 
 //判断两个IP是否属于同一子网
 import java.util.Scanner;

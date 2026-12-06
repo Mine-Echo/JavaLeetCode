@@ -1,3 +1,5 @@
+package JZOffer;
+
 //扑克牌顺子
 public class JZ61 {
     /**

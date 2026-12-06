@@ -1,3 +1,5 @@
+package JZOffer;
+
 //整数的整数次方
 public class JZ16 {
     public double Power(double base, int exponent) {

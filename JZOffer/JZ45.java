@@ -1,3 +1,5 @@
+package JZOffer;
+
 //把数组排成最小的数
 import java.util.*;
 public class JZ45 {

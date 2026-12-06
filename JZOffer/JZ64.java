@@ -1,3 +1,5 @@
+package JZOffer;
+
 //求1+2+3+...+n
 
 public class JZ64 {

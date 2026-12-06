@@ -1,3 +1,5 @@
+package JZOffer;
+
 //链表的公共节点
 
 public class JZ52 {

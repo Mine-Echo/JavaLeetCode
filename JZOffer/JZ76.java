@@ -1,3 +1,5 @@
+package JZOffer;
+
 //删除链表中的重复节点
 public class JZ76 {
 

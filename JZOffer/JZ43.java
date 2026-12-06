@@ -1,3 +1,5 @@
+package JZOffer;
+
 //整数中1出现的次数
 
 public class JZ43 {

@@ -1,3 +1,5 @@
+package JZOffer;
+
 //数组中超过半数的数
 // import java.util.HashMap;
 // import java.util.Map;

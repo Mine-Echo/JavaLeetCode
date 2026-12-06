@@ -1,3 +1,5 @@
+package JZOffer;
+
 //构建乘积数组
 public class JZ66 {
     /**

@@ -1,3 +1,5 @@
+package Huawei;
+
 
 //24点运算
 import java.util.*;

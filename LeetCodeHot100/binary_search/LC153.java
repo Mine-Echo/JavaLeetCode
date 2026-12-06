@@ -1,3 +1,5 @@
+package LeetCodeHot100.binary_search;
+
 public class LC153 {
     public int findMin(int[] nums) {
         int left=0,right = nums.length-1;

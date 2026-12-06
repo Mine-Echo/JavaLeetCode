@@ -1,3 +1,5 @@
+package JZOffer;
+
 //第一个只出现一次的字符
 import java.util.*;
 public class JZ50 {

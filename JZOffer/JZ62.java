@@ -1,3 +1,5 @@
+package JZOffer;
+
 //圆圈中最后剩下的数
 public class JZ62 {
     /**

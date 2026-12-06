@@ -1,3 +1,5 @@
+package JZOffer;
+
 //和为S的连续正数序列
 import java.util.*;
 public class JZ74 {

@@ -1,3 +1,5 @@
+package JZOffer;
+
 //矩阵覆盖
 public class JZ70 {
     public int rectCover(int target) {

@@ -1,3 +1,5 @@
+package LeetCodeHot100.binary_search;
+
 public class LC33 {
     // 每次mid会把数组分成两部分，一部分有序，一部分有断点，分类讨论
     public int search(int[] nums, int target) {

@@ -1,3 +1,5 @@
+package JZOffer;
+
 //小丑数
 import java.util.*;
 

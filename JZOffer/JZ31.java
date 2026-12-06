@@ -1,3 +1,5 @@
+package JZOffer;
+
 //栈的压入弹出序列
 
 import java.util.Stack;

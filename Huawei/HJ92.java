@@ -1,3 +1,5 @@
+package Huawei;
+
 
 //在字符串中找出连续最长字符串
 import java.util.ArrayList;

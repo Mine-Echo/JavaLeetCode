@@ -1,3 +1,5 @@
+package JZOffer;
+
 //机器人的运动范围
 
 public class JZ13 {

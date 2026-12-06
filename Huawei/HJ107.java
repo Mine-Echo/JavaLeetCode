@@ -1,3 +1,5 @@
+package Huawei;
+
 
 //求解立方根
 import java.util.Scanner;

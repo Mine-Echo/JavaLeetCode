@@ -1,3 +1,5 @@
+package JZOffer;
+
 //数组中的逆序对
 public class JZ51 {
     /**

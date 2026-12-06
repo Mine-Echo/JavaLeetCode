@@ -1,3 +1,5 @@
+package JZOffer;
+
 class LeetCode240 {
     public boolean searchMatrix(int[][] matrix, int target) {
         //从右上角往左/往下搜索

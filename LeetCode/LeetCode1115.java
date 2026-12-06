@@ -1,4 +1,4 @@
-// package LeetCode;
+package LeetCode;
 //交替打印FooBar
 
 import java.util.concurrent.locks.Condition;
