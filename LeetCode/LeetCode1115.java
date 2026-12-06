@@ -6,7 +6,7 @@ import java.util.concurrent.locks.ReentrantLock;
 
 public class LeetCode1115 {
     class SynchronizedMethod {
-        
+
         private int n;
 
         private Boolean flag = true;
